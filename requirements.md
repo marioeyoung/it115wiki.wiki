@@ -26,6 +26,14 @@ Your group will present your team's wiki in 2 weeks. Each team's lead will prese
 Roles:
 
 Your group may or may not want to consider assigning/volunteering for one or more of the following roles for this wiki project:
+<ul>
+<li>Team Lead</li>
+<li>Editor</li>
+<li>Researcher</li>
+<li>Repo/Wiki Owner</li>
+</ul>
+The above list is in no way comprehensive, nor does it represent concrete roles that MUST be assigned.
+
 
 Team Lead
 Editor
