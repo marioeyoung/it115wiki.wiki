@@ -1,3 +1,4 @@
 # Welcome to the it115-wiki-assignment wiki!
 ## The History of Windows
+---
 This wiki covers a brief look at the history of the Microsoft Windows &copy; operating System. We have separated this history out into four mains sections.
