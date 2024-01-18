@@ -32,13 +32,7 @@ Your group may or may not want to consider assigning/volunteering for one or mor
 <li>Researcher</li>
 <li>Repo/Wiki Owner</li>
 </ul>
-The above list is in no way comprehensive, nor does it represent concrete roles that MUST be assigned.
 
-
-Team Lead
-Editor
-Researcher
-Repo/Wiki Owner
 The above list is in no way comprehensive, nor does it represent concrete roles that MUST be assigned.
 
 Performing a specific role DOES NOT mean that you do not have to write a wiki page in addition to your role.
