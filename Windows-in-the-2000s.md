@@ -1,6 +1,6 @@
 # Windows XP
 
-Windows XP, released by Microsoft in 2001 [[1|https://github.com/marioeyoung/it115wiki/wiki/Windows-in-the-2000s#references]], marked a significant milestone in the evolution of the Windows operating system. Known for its stability and user-friendly interface, XP brought together the consumer-oriented Windows 9x series and the business-oriented Windows NT/2000. It introduced a redesigned graphical user interface and improved hardware support. Windows XP quickly gained widespread adoption, becoming one of the most popular and enduring Windows versions. Its support continued for over a decade, with Microsoft releasing multiple service packs to enhance security and functionality. However, by April 2014, Microsoft officially ended support for Windows XP, urging users to upgrade to more modern operating systems.
+Windows XP, released by Microsoft in 2001 [[<sup>[1]</sup>|https://github.com/marioeyoung/it115wiki/wiki/Windows-in-the-2000s#references]], marked a significant milestone in the evolution of the Windows operating system. Known for its stability and user-friendly interface, XP brought together the consumer-oriented Windows 9x series and the business-oriented Windows NT/2000. It introduced a redesigned graphical user interface and improved hardware support. Windows XP quickly gained widespread adoption, becoming one of the most popular and enduring Windows versions. Its support continued for over a decade, with Microsoft releasing multiple service packs to enhance security and functionality. However, by April 2014, Microsoft officially ended support for Windows XP, urging users to upgrade to more modern operating systems.
 
 
 ---
@@ -16,4 +16,4 @@ Launched in 2009, Windows 7 aimed to address the criticisms of Windows Vista and
 
 
 ## References
-[^1]: Stories, Microsoft, 24 Aug. 2001, [An inside Look at the Months-Long Process of Getting Windows XP Ready for Release to Manufacturing](news.microsoft.com/2001/08/24/an-Inside-look-at-the-months-long-process-of-getting-windows-xp-ready-for-release-to-manufacturing/). 
+<sup>[1]</sup>: Stories, Microsoft, 24 Aug. 2001, [An inside Look at the Months-Long Process of Getting Windows XP Ready for Release to Manufacturing](news.microsoft.com/2001/08/24/an-Inside-look-at-the-months-long-process-of-getting-windows-xp-ready-for-release-to-manufacturing/). 
