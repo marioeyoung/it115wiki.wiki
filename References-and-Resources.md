@@ -7,7 +7,11 @@ insert links here
 insert links here
 
 ## Windows in the 2000's
-insert links here
+Stories, Microsoft, 24 Aug. 2001, [An inside Look at the Months-Long Process of Getting Windows XP Ready for Release to Manufacturing](news.microsoft.com/2001/08/24/an-Inside-look-at-the-months-long-process-of-getting-windows-xp-ready-for-release-to-manufacturing/). 
+
+Paul Thurrott. Product Review Content from SuperSite for Windows, 6 Oct. 2010, [The Road to Gold (Part Three)](web.archive.org/web/20170829035957/winsupersite.com/article/product-review/the-road-to-gold-part-three). 
+
+
 
 ## Windows in the 10's and Beyond
 insert links here
