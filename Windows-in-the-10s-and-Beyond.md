@@ -11,6 +11,9 @@ In addition to these improvements, Windows 10 also made significant advancements
 Windows 11, released in 2021, builds on these advances and offers even more improvements to user experience and productivity. The operating system includes a new Start menu with support for pinned apps and quick access to the Microsoft Store, as well
 
 References:
+
 1- https://learn.microsoft.com/en-us/azure/virtual-desktop/teams-supported-features?source=recommendations
+
 2- https://www.pcworld.com/article/393263/windows-10-at-5-years-how-it-transformed-the-pc.html
+
 3- https://techcommunity.microsoft.com/t5/windows-11/windows-11-vs-windows-10-a-comprehensive-comparison-of-features/m-p/3760255
