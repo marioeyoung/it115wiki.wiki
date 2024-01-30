@@ -8,7 +8,11 @@ https://www.dpscomputing.com/blog/2012/02/17/microsoft-windows-a-brief-history/
 https://ravindugunarathna.medium.com/evolution-of-windows-6a6f8374919d
 
 ## Windows in the 90's
-insert links here
+Windows OS History: Evolution of Windows Operating System from 1 to 11
+(https://softwarekeep.com/blog/history-of-windows-operating-system)
+
+From Windows 1 to Windows 10: 29 years of Windows evolution
+(https://www.theguardian.com/technology/2014/oct/02/from-windows-1-to-windows-10-29-years-of-windows-evolution)
 
 ## Windows in the 2000's
 Stories, Microsoft, 24 Aug. 2001, [An inside Look at the Months-Long Process of Getting Windows XP Ready for Release to Manufacturing](news.microsoft.com/2001/08/24/an-Inside-look-at-the-months-long-process-of-getting-windows-xp-ready-for-release-to-manufacturing/). 
