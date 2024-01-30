@@ -22,7 +22,12 @@ Paul Thurrott. Product Review Content from SuperSite for Windows, 6 Oct. 2010, [
 
 
 ## Windows in the 10's and Beyond
-insert links here
+
+1- https://learn.microsoft.com/en-us/azure/virtual-desktop/teams-supported-features?source=recommendations
+
+2- https://www.pcworld.com/article/393263/windows-10-at-5-years-how-it-transformed-the-pc.html
+
+3- https://techcommunity.microsoft.com/t5/windows-11/windows-11-vs-windows-10-a-comprehensive-comparison-of-features/m-p/3760255
 
 [Table of Contents](https://github.com/marioeyoung/it115wiki/wiki/Table-Of-Contents)
 
